@@ -1,4 +1,4 @@
-In order to build this project you need an App ID.
+In order to build this project you need an App ID. Anything else should just work.
 
 create a file in `<git root>\MusicPlayer\SecureConstents.cs` with
 
